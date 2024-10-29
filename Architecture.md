@@ -1,3 +1,3 @@
 The following image shows a simplified build and deployment pipeline. 
 
-![initial architecture](src/img/architecture.svg "Initial Architecture")
+![build and deploy architecture](src/img/architecture/architecture.svg "build and deploy architecture")
