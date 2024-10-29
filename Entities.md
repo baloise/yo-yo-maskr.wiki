@@ -1,6 +1,7 @@
 yo-yo-maskᴙ supports the following entities and locales
 
 **Locales**
+
 DE-CH, DE-DE, FR-FR, IT-IT, EN-GB, BE-NL
 
 **Entities**
